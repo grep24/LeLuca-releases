@@ -1,6 +1,6 @@
 # LeLuca Privacy Policy
 
-Effective date: July 10, 2026
+Effective date: November 5, 2026
 
 LeLuca is a local-first meeting recording, transcription, and notes app. LeLuca
 does not operate a developer-controlled server and does not include advertising,
@@ -16,15 +16,26 @@ cloud credentials in Settings.
 ## Recording and transcription
 
 LeLuca accesses the microphone only after you start a recording. If you choose
-system-audio recording, macOS may request Screen Recording permission; LeLuca
-uses that permission to capture audio and does not record or store screen
-pixels. Speech transcription runs locally on your device. The AI notes layer
-does not upload your original audio.
+to record system audio, macOS asks for System Audio Recording permission;
+LeLuca uses it only to record the sound of the meeting while a recording runs.
+Speech transcription (Whisper), live captions (Apple speech recognition), live
+translation (Apple Translation), and live notes (Apple Intelligence) run on
+your device. The AI notes layer does not upload your original audio.
+
+## Meeting call detection
+
+To offer recording when a call starts and to stop it when the call ends,
+LeLuca checks which meeting apps (for example Zoom, Tencent Meeting, Feishu,
+or Teams) are currently using the microphone. It reads only the app's
+identifier from macOS, never that app's audio, and keeps nothing. You can turn
+this off in Settings.
 
 ## Optional cloud AI services
 
-You may use Apple Intelligence entirely on-device, or choose ChatGPT, the
-OpenAI API, the Anthropic API, or OpenRouter. Each cloud provider requires your
+By default, minutes and answers are written by Apple Intelligence on your
+device. You may also choose ChatGPT, the OpenAI API, the Anthropic API, or
+OpenRouter, or use ChatGPT as a backup when Apple Intelligence cannot finish.
+These services are not offered in the China mainland App Store. Each cloud provider requires your
 permission before LeLuca sends transcript text.
 
 When you request a cloud summary or ask a question, LeLuca sends only the
@@ -54,7 +65,7 @@ https://github.com/grep24/LeLuca-releases/issues
 
 # LeLuca 隐私政策
 
-生效日期：2026 年 7 月 10 日
+生效日期：2026 年 11 月 5 日
 
 LeLuca 是一款以本地处理为优先的会议录音、语音转写与会议笔记 App。LeLuca
 不使用开发者自建服务器，也不包含广告、分析 SDK 或用户追踪。
@@ -68,14 +79,23 @@ LeLuca 是一款以本地处理为优先的会议录音、语音转写与会议�
 ## 录音与转写
 
 仅当您主动开始录音时，LeLuca 才会访问麦克风。如果您选择录制系统声音，
-macOS 可能会请求“屏幕录制”权限；LeLuca 仅使用该权限采集音频，不会录制
-或保存屏幕画面。语音转写在您的设备本地完成。AI 会议纪要层不会上传原始
-音频。
+macOS 会请求“系统音频录制”权限；LeLuca 仅在录音进行时用它录下会议的声音。
+语音转写（Whisper）、实时字幕（Apple 语音识别）、实时翻译（Apple 翻译）和
+实时纪要（Apple Intelligence）都在您的设备上完成。AI 会议纪要层不会上传
+原始音频。
+
+## 会议通话检测
+
+为了在通话开始时提醒录音、在通话结束时停止录制，LeLuca 会检查哪些会议
+App（例如 Zoom、腾讯会议、飞书或 Teams）正在使用麦克风。它只从 macOS
+读取 App 的标识，从不读取该 App 的音频，也不保存任何记录。您可以在“设置”
+中关闭此功能。
 
 ## 可选的云端 AI 服务
 
-您可以使用完全在本机运行的 Apple Intelligence，也可以选择 ChatGPT、
-OpenAI API、Anthropic API 或 OpenRouter。每个云端服务都需要先取得您的
+纪要与问答默认由 Apple Intelligence 在您的设备上完成。您也可以选择
+ChatGPT、OpenAI API、Anthropic API 或 OpenRouter，或在 Apple Intelligence
+无法完成时使用 ChatGPT 作为备用。中国大陆 App Store 不提供这些服务。每个云端服务都需要先取得您的
 明确许可，LeLuca 才会发送逐字稿文本。
 
 当您请求云端摘要或针对会议提问时，LeLuca 只会把完成该请求所需的逐字稿
